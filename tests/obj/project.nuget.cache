@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "C2+QR9qxL0g=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\WIN\\Documents\\Codex\\2026-12-12\\SmartSelection\\tests\\SmartSelection.Tests.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\WIN\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.34\\microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\WIN\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.34\\microsoft.windowsdesktop.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\WIN\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.34\\microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\WIN\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.34\\microsoft.netcore.app.host.win-x64.8.0.34.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,3 @@
+title: "智能选取"
+description: "先选中建筑、天然矿物或掉落物，之后按住 Ctrl 使用挖掘、拆解、清扫、取消或优先度拖拽时只作用于同类对象。"
+staticID: "caimao.SmartSelection"

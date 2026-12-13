@@ -1,0 +1,11 @@
+C:\Users\WIN\Documents\项目\SmartSelection\bin\Debug\mod.yaml
+C:\Users\WIN\Documents\项目\SmartSelection\bin\Debug\mod_info.yaml
+C:\Users\WIN\Documents\项目\SmartSelection\bin\Debug\SmartSelection.dll
+C:\Users\WIN\Documents\项目\SmartSelection\bin\Debug\SmartSelection.pdb
+C:\Users\WIN\Documents\项目\SmartSelection\obj\Debug\SmartSelection.csproj.AssemblyReference.cache
+C:\Users\WIN\Documents\项目\SmartSelection\obj\Debug\SmartSelection.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WIN\Documents\项目\SmartSelection\obj\Debug\SmartSelection.AssemblyInfoInputs.cache
+C:\Users\WIN\Documents\项目\SmartSelection\obj\Debug\SmartSelection.AssemblyInfo.cs
+C:\Users\WIN\Documents\项目\SmartSelection\obj\Debug\SmartSelection.csproj.CoreCompileInputs.cache
+C:\Users\WIN\Documents\项目\SmartSelection\obj\Debug\SmartSelection.dll
+C:\Users\WIN\Documents\项目\SmartSelection\obj\Debug\SmartSelection.pdb

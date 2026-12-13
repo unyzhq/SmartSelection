@@ -1,0 +1,21 @@
+{
+  "numberOfCycles": 55,
+  "numberOfDuplicants": 9,
+  "baseName": "SmartSelection 实验室",
+  "isAutoSave": false,
+  "originalSaveName": "SS-Lab-Seed.sav",
+  "saveMajorVersion": 7,
+  "saveMinorVersion": 39,
+  "clusterId": "expansion1::clusters/VanillaSandstoneCluster",
+  "worldTraits": null,
+  "sandboxEnabled": true,
+  "colonyGuid": "32ddfaff-61de-4b59-b0e4-5ee97db27ae5",
+  "dlcId": null,
+  "dlcIds": [
+    "EXPANSION1_ID",
+    "DLC2_ID",
+    "DLC3_ID",
+    "DLC4_ID",
+    "DLC5_ID"
+  ]
+}

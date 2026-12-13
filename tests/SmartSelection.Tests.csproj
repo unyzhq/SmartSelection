@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\AlphaClip.cs" Link="AlphaClip.cs" />
+    <Compile Include="..\SelectionState.cs" Link="SelectionState.cs" />
+    <Compile Include="..\ToolGesture.cs" Link="ToolGesture.cs" />
+    <Compile Include="..\ToolCompatibility.cs" Link="ToolCompatibility.cs" />
+    <Compile Include="..\ToolPatches.cs" Link="ToolPatches.cs" />
+    <Compile Include="..\AdditionalToolPatches.cs" Link="AdditionalToolPatches.cs" />
+    <Compile Include="..\PipeContents.cs" Link="PipeContents.cs" />
+    <Compile Include="..\MoveDestinations.cs" Link="MoveDestinations.cs" />
+    <Compile Include="..\HarvestCancelPatch.cs" Link="HarvestCancelPatch.cs" />
+    <Compile Include="..\FilterLabelText.cs" Link="FilterLabelText.cs" />
+  </ItemGroup>
+</Project>
+
+

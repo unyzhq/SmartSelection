@@ -1,0 +1,16 @@
+C:\Users\WIN\Documents\Codex\2026-12-12\SmartSelection\tests\bin\Debug\net8.0\SmartSelection.Tests.exe
+C:\Users\WIN\Documents\Codex\2026-12-12\SmartSelection\tests\bin\Debug\net8.0\SmartSelection.Tests.deps.json
+C:\Users\WIN\Documents\Codex\2026-12-12\SmartSelection\tests\bin\Debug\net8.0\SmartSelection.Tests.runtimeconfig.json
+C:\Users\WIN\Documents\Codex\2026-12-12\SmartSelection\tests\bin\Debug\net8.0\SmartSelection.Tests.runtimeconfig.dev.json
+C:\Users\WIN\Documents\Codex\2026-12-12\SmartSelection\tests\bin\Debug\net8.0\SmartSelection.Tests.dll
+C:\Users\WIN\Documents\Codex\2026-12-12\SmartSelection\tests\bin\Debug\net8.0\SmartSelection.Tests.pdb
+C:\Users\WIN\Documents\Codex\2026-12-12\SmartSelection\tests\obj\Debug\net8.0\SmartSelection.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WIN\Documents\Codex\2026-12-12\SmartSelection\tests\obj\Debug\net8.0\SmartSelection.Tests.AssemblyInfoInputs.cache
+C:\Users\WIN\Documents\Codex\2026-12-12\SmartSelection\tests\obj\Debug\net8.0\SmartSelection.Tests.AssemblyInfo.cs
+C:\Users\WIN\Documents\Codex\2026-12-12\SmartSelection\tests\obj\Debug\net8.0\SmartSelection.Tests.csproj.CoreCompileInputs.cache
+C:\Users\WIN\Documents\Codex\2026-12-12\SmartSelection\tests\obj\Debug\net8.0\SmartSelection.Tests.dll
+C:\Users\WIN\Documents\Codex\2026-12-12\SmartSelection\tests\obj\Debug\net8.0\refint\SmartSelection.Tests.dll
+C:\Users\WIN\Documents\Codex\2026-12-12\SmartSelection\tests\obj\Debug\net8.0\SmartSelection.Tests.pdb
+C:\Users\WIN\Documents\Codex\2026-12-12\SmartSelection\tests\obj\Debug\net8.0\SmartSelection.Tests.genruntimeconfig.cache
+C:\Users\WIN\Documents\Codex\2026-12-12\SmartSelection\tests\obj\Debug\net8.0\ref\SmartSelection.Tests.dll
+C:\Users\WIN\Documents\Codex\2026-12-12\SmartSelection\tests\obj\Debug\net8.0\SmartSel.84C4EE4D.Up2Date

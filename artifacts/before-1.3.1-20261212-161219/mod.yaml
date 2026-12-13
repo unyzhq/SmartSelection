@@ -1,0 +1,3 @@
+title: "智能选取"
+description: "选中建筑、矿物、掉落物、植物、动物或液体，按住 Ctrl 拖拽工具仅处理同类型对象；支持迁移目的地、攻击、捕捉、消毒、擦拭、收获、折断及按内容物清空管道。"
+staticID: "caimao.SmartSelection"
